@@ -1,0 +1,10 @@
+[project]
+name = "unmark-local"
+version = "0.1.0"
+description = "Local, verified AI metadata processing for Story photos"
+requires-python = ">=3.14,<3.15"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

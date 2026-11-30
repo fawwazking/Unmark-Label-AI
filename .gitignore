@@ -1,0 +1,16 @@
+.venv/
+.tools/
+.unmark/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+test-results/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+.coverage
+htmlcov/
+.ruff_cache/
+BUILD_STATUS.md
